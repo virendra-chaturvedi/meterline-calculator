@@ -23,6 +23,21 @@ Research notes from developers and engineers running LLM APIs in production. Ins
 
 ---
 
-## Interview #2 — Pending Reply (LinkedIn Outreach)
+## Interview #2 — Virendra Meena, AI Product Builder
 * **Date:** Dec 17, 2026
-* **Status:** Active conversation started; waiting for details on LLM providers, models, and task types.
+* **Channel:** LinkedIn DM
+* **Domain / Context:** Portfolio & RAG-based AI projects (tool calling, database queries, structured output, chat).
+
+### Key Takeaways
+1. **Task-Level Visibility:** Uses Langfuse for observability to track token usage per task cleanly from day one.
+2. **Real-World Use Cases:** Common workflows include RAG, database querying, tool calling, and structured outputs.
+
+### How This Changed Meterline's Design
+* Kept cost breakdowns simple and easy to track per request so builders can monitor spend early on.
+* Included lightweight models (like `GPT-4o mini` and `Gemini 2.5 Flash`) suitable for chat, tool calling, and structured output tasks.
+
+---
+
+## Pending Outreach
+* **AI-First Engineer (DRDO alum):** Initial positive response; follow-up message sent, waiting for reply.
+* **Shikhar Jaiswal:** Replied saying he will connect once free.
