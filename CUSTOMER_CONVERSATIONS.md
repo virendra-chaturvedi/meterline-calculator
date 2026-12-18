@@ -2,42 +2,33 @@
 
 Research notes from developers and engineers running LLM APIs in production. Insights here directly inform Meterline's calculation metrics and feature priorities.
 
----
 
-## Interview #1 — Lead AI Engineer (Anonymous by request)
-* **Date:** Dec 16, 2026
-* **Channel:** LinkedIn DM
-* **Domain / Production Context:** LLM-powered clinical matching and automotive reservation platforms (AWS CloudWatch & structured application logs).
+## Conversation 1 — C.J. (Lead AI Engineer, Anonymous by request)
+- **Role & Company Stage:** Lead AI Engineer (GenAI, RAG, Agentic AI, AWS/MLOps); company stage not disclosed
+- **Approximate Monthly LLM Spend:** Not disclosed (tracked per-service, per-feature, and per-transaction)
+- **Summary:** Async LinkedIn DM exchange covering multi-level LLM spend tracking, observability, cost controls, and upfront cost estimation for clinical matching and automotive reservation workflows.
+- **Direct Quotes:**
+  - "I track API spend at multiple levels rather than just looking at the overall monthly bill."
+  - "My overall approach is to treat API cost as an engineering metric, just like latency, throughput, and reliability."
+  - "Observability stack what you have build earlier , helps in managing that."
+- **Most Surprising Takeaway:** Rather than relying only on a pre-launch spreadsheet, they lean on an existing observability stack (AWS CloudWatch metrics and structured logs) alongside per-transaction unit economics.
+- **Product Impact:** Reinforced separating input vs. output tokens in Meterline, adding per-request cost visibility, and positioning the estimator as an upfront planning aid alongside runtime observability.
 
-### Key Takeaways
-1. **Separate Input vs. Output Token Tracking:** Output tokens significantly impact overall spend and must be tracked separately from input tokens.
-2. **Transaction-Level Unit Economics:** Tracking only the overall monthly bill hides problems; teams monitor **cost per request/transaction**, model-wise spend, and feature/customer-wise breakdowns.
-3. **Observability for Upfront Estimates:** An existing observability stack (CloudWatch metrics, structured logs, token counts) helps teams estimate and manage costs when launching or scaling new LLM workflows.
-4. **Cost as an Engineering Metric:** API cost is treated alongside latency, throughput, and reliability—not as a separate finance-only number.
-5. **Optimization Levers Used:** Smaller models for simpler tasks, prompt optimization, caching, batching, avoiding unnecessary LLM calls, and setting budget thresholds/alerts.
 
-### How This Changed Meterline's Design
-* Modeled **input tokens** and **output tokens** as distinct calculation inputs instead of a single blended token count.
-* Made **cost per request / transaction** a first-class metric alongside total monthly spend.
-* Structured optimization levers directly around real-world practices (model routing, caching, batching).
+## Conversation 2 — Virendra Meena (AI Product Builder)
+- **Role & Company Stage:** AI Product Builder; personal/portfolio projects (pre-production stage)
+- **Approximate Monthly LLM Spend:** Very low / minimal ("no too much expenses till now", portfolio projects)
+- **Summary:** Async LinkedIn DM exchange about his current LLM stack, RAG embedding setup, and how he monitors task-level token usage during development.
+- **Direct Quotes:**
+  - "For my projects I am using gpt 4.o mini as brain which tackle task like tool calling, database query, structured output, chat where needed in project and small opensource model for generating embedding in RAG project."
+  - "Mainly my project are about portfolio projects, so there is no too much expenses till now,"
+  - "And I use langfuse as observibility tool which tells how many token are used for these particular task.."
+- **Most Surprising Takeaway:** Even at the portfolio-project stage with low spend, he already pairs a cheap main model (GPT-4o mini) with a small open-source embedding model and uses Langfuse for task-level token visibility.
+- **Product Impact:** Validated supporting multi-line workloads (mixing a primary LLM with a smaller model for embeddings/side tasks) and keeping an honest "already efficient / low savings" message when a user is already on a lean stack like GPT-4o mini.
 
----
 
-## Interview #2 — Virendra Meena, AI Product Builder
-* **Date:** Dec 17, 2026
-* **Channel:** LinkedIn DM
-* **Domain / Context:** Portfolio & RAG-based AI projects (tool calling, database queries, structured output, chat).
-
-### Key Takeaways
-1. **Task-Level Visibility:** Uses Langfuse for observability to track token usage per task cleanly from day one.
-2. **Real-World Use Cases:** Common workflows include RAG, database querying, tool calling, and structured outputs.
-
-### How This Changed Meterline's Design
-* Kept cost breakdowns simple and easy to track per request so builders can monitor spend early on.
-* Included lightweight models (like `GPT-4o mini` and `Gemini 2.5 Flash`) suitable for chat, tool calling, and structured output tasks.
-
----
-
-## Pending Outreach
-* **AI-First Engineer (DRDO alum):** Initial positive response; follow-up message sent, waiting for reply.
-* **Shikhar Jaiswal:** Replied saying he will connect once free.
+## Conversation 3 — Pending (Follow-up sent)
+Three additional engineers agreed to connect via LinkedIn DM and are awaiting replies on the follow-up questions:
+- **Shikhar Jaiswal** (AI Engineer @TCS) — replied: *"Hello, once i will free i will make sure to get connect with you"*
+- **Nitin Singh** (AI First Engineer, former intern at DRDO) — replied: *"Sure Virendra"* (follow-up question sent)
+- **Aryan Sharma** (Software Engineer) — replied: *"Yeah, for sure."* (follow-up question sent)
