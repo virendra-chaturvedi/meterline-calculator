@@ -16,3 +16,8 @@
 * Created `src/lib/pricing.ts` with a simple `ModelPricing` interface and baseline pricing data for `GPT-4o`, `GPT-4o mini`, `Gemini 2.5 Flash`, and `Claude 3.5 Sonnet`.
 * Created `src/lib/calculator.ts` with beginner-friendly, step-by-step logic to compute baseline vs. optimized monthly costs (including prompt caching and batch discounts) and basic checks for negative values.
 * Moved `src/lib` out of `src/app` to keep calculation logic cleanly separated from UI routes.
+
+
+### Day 3 — Dec 18, 2026: Basic Calculator UI
+* Built `src/app/page.tsx` with model selection, daily traffic/token inputs, prompt caching slider, batch API toggle, and live monthly cost breakdown.
+* Connected UI directly to `src/lib/pricing.ts` and `src/lib/calculator.ts` using simple React `useState`.
