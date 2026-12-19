@@ -27,8 +27,19 @@ Research notes from developers and engineers running LLM APIs in production. Ins
 - **Product Impact:** Validated supporting multi-line workloads (mixing a primary LLM with a smaller model for embeddings/side tasks) and keeping an honest "already efficient / low savings" message when a user is already on a lean stack like GPT-4o mini.
 
 
-## Conversation 3 — Pending (Follow-up sent)
-Three additional engineers agreed to connect via LinkedIn DM and are awaiting replies on the follow-up questions:
+## Conversation 3 — Aryan Sharma (Completed, Dec 18, 2026)
+- **Role / Context:** Independent freelance Software Engineer.
+- **Current LLM Stack:** None (not using LLM providers or APIs currently).
+- **Key Insight:** Focused on client acquisition and freelance work; not an immediate target buyer for token-based API cost optimization.
+
+
+## Conversation 4 — Aendra Shukla (Completed, Dec 18, 2026)
+- **Role / Context:** Developer building agentic harnesses.
+- **Current LLM Stack:** Locally hosted models (self-hosted).
+- **Key Insight:** Highlights a key Meterline segment boundary—teams running local models care about GPU/infra/harness overhead rather than per-token API pricing.
+
+
+## Conversation 5 — Pending (Follow-up sent)
+Two additional engineers agreed to connect via LinkedIn DM and are awaiting replies on the follow-up questions:
 - **Shikhar Jaiswal** (AI Engineer @TCS) — replied: *"Hello, once i will free i will make sure to get connect with you"*
 - **Nitin Singh** (AI First Engineer, former intern at DRDO) — replied: *"Sure Virendra"* (follow-up question sent)
-- **Aryan Sharma** (Software Engineer) — replied: *"Yeah, for sure."* (follow-up question sent)
