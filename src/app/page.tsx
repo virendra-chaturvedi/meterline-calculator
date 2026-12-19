@@ -70,9 +70,15 @@ export default function HomePage() {
   const result = useMemo(() => calculatePortfolio(lines), [lines]);
   const resultRecord = result as unknown as Record<string, number>;
   const baselineMonthly =
-    resultRecord.baselineMonthly ?? resultRecord.totalBaselineMonthly ?? 0;
+    resultRecord.currentMonthlySpend ??
+    resultRecord.baselineMonthly ??
+    resultRecord.totalBaselineMonthly ??
+    0;
   const optimizedMonthly =
-    resultRecord.optimizedMonthly ?? resultRecord.totalOptimizedMonthly ?? 0;
+    resultRecord.optimizedMonthlySpend ??
+    resultRecord.optimizedMonthly ??
+    resultRecord.totalOptimizedMonthly ??
+    0;
   const monthlySavings =
     resultRecord.monthlySavings ??
     resultRecord.totalMonthlySavings ??
