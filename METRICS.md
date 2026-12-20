@@ -16,3 +16,9 @@ Lightweight metrics to validate adoption, accuracy, and lead generation without 
 ## Engineering & Reliability Metrics
 - **CI Pass Rate:** `100%` (`tsc --noEmit`, `npm run lint`, `npm run build` green on `main`).
 - **API Guardrails:** `0` uncaught errors on `/api/intake` and `/api/reports`; prompt input capped at `1,500` chars.
+
+## Instrumentation & Guardrail Notes
+- **Fallback & Error Tracking:** Track `/api/intake` timeout/invalid-JSON fallback rate alongside manual-edit completion so AI outages do not block estimates.
+- **Lead-Capture Quality:** Pair `meterline_cta` impressions (`> $1,000/month` savings) with email/report-save capture and actual audit follow-through.
+- **Honest-Math Guardrail:** Monitor low-savings (`< $50/month`) sessions separately so optimization levers never inflate projected savings just to hit funnel goals.
+- **Release Verification Cadence:** Re-check CI status, API error logs, and `/r/[slug]` rendering after each deployment window before counting weekly funnel numbers.

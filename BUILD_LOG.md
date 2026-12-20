@@ -21,9 +21,21 @@
 
 
 ## Day 3 (Dec 18, 2026) — Status
+**Hours worked:** 5
 - Integrated Plain-English AI Intake (`src/app/api/intake/route.ts`) with IP rate limiting, daily spend cap hooks, and graceful fallback when `OPENAI_API_KEY` is unset.
 - Updated `src/app/page.tsx` to align with `calculatePortfolio` and `ModelSpec` exports, add AI draft review/apply UI, and wire the Save & Share Report lead-capture form.
 - Added backend persistence, abuse controls, email reporting, and schema (`supabase_schema.sql`, `src/lib/db.ts`, `src/lib/abuse.ts`, `src/lib/email.ts`, `src/app/api/reports/route.ts`).
 - Created privacy-stripped public report route `src/app/r/[slug]/page.tsx` with OpenGraph and Twitter/X metadata.
 - Documented system boundaries in `PROMPTS.md`; kept `.env.local` out of Git.
 - Remaining for Day 4+: `.github/workflows/ci.yml`, Vercel deployment, pricing audit/chart polish, and remaining engineering/entrepreneurial docs ahead of the Dec 21 deadline.
+
+
+## Day 4 - Dec 19, 2026 (Retroactive Catch-Up Log)
+**Hours worked:** 4
+- **What I did:** Missed logging a dedicated entry on Dec 19; carried forward work on `.github/workflows/ci.yml` cleanup, Next.js build/prerender checks on `/r/[slug]`, and reviewing the remaining MVP documentation ahead of the Dec 21 deadline.
+- **Blockers / Open Questions:** Awaiting replies on pending LinkedIn outreach for the third completed interview in `CUSTOMER_CONVERSATIONS.md`.
+
+## Day 5 - Dec 20, 2026
+**Hours worked:** 3
+- **What I did:** Updated and expanded `RETRO.md` (5-part structure, ownership phrasing, and CI/YAML disclosure), expanded `LANDING_COPY.md`, added guardrail/instrumentation notes to `METRICS.md`, formatted `MODEL_TIERS.md`, and reviewed `UNIT_ECONOMICS.md` and `CUSTOMER_CONVERSATIONS.md` against rubric targets.
+- **Blockers / Open Questions:** One more completed customer interview is still needed to finalize `CUSTOMER_CONVERSATIONS.md`; final Vercel production smoke tests and `README.md` URL update remain before submission.

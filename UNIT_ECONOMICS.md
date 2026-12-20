@@ -7,7 +7,7 @@ An overview of Meterline's operating cost structure, zero-cost MVP stack, and ho
 ## Operating Cost Breakdown (MVP Stage)
 
 | Component | Tier | Plan | Monthly Cost | Notes |
-
+| --- | --- | --- | --- | --- |
 | **Frontend & API Hosting** | Vercel (Hobby) | `$0` | Serves `/`, `/api/intake`, `/api/reports`, and dynamic `/r/[slug]` routes |
 | **Database** | Supabase (Free) | `$0` | Stores generated reports (`public.reports`) and slug lookups |
 | **CI/CD** | GitHub Actions (Public Repo) | `$0` | Runs `tsc --noEmit`, `npm run lint`, and `npm run build` on push to `main` |
@@ -39,3 +39,13 @@ Because the calculator itself costs near-zero to run per user, Meterline works a
 - Potential monetization paths include:
   - **Advisory / Audit:** One-time LLM cost & routing audit for teams with significant monthly spend.
   - **Pro / Team Tier:** Saved workspaces, live usage imports, and multi-model benchmarking alerts.
+
+---
+
+## Scaling & Margin Guardrails
+
+- **Free-Tier Cliffs:** Track storage growth in `public.reports`, bandwidth on `/r/[slug]`, and `/api/intake` call volume so migrations to paid hosting or database tiers happen before hard limits break sessions.
+- **Variable Cost vs. Lead Value:** Keep AI intake strictly optional and short-prompted so low-intent or zero-savings visitors never create meaningful marginal burn.
+- **Audit Gross Margin:** Scope post-MVP cost audits around concrete architecture deliverables (routing rules, cache hit-rate targets, and CI/eval checks) rather than open-ended consulting hours.
+
+---

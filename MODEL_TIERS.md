@@ -6,11 +6,11 @@ Meterline groups LLM models into three practical tiers so teams can map each wor
 
 ## Tier Definitions
 
-| Tier : Typical Role , Example Models , Best Fit Workloads 
-
-| **Tier 1 — Flagship** : Highest reasoning & nuance | GPT Flagship, Claude Opus/Sonnet flagship | Complex multi-step reasoning, ambiguous customer escalations, high-stakes code/analysis |
-| **Tier 2 — Balanced / Mid** : Strong quality at a fraction of flagship cost | GPT mid-tier, Claude Sonnet / balanced equivalents | Customer support chat, RAG synthesis, structured extraction, general summarization |
-| **Tier 3 — Small / Fast** : Ultra-low token cost & latency | GPT-4o mini / small open-weights equivalents | Classification, routing, formatting, tool-call arguments, nightly batch summaries |
+| Tier | Typical Role | Example Models | Best Fit Workloads |
+| --- | --- | --- | --- |
+| **Tier 1 — Flagship** | Highest reasoning & nuance | GPT Flagship, Claude Opus/Sonnet flagship | Complex multi-step reasoning, ambiguous customer escalations, high-stakes code/analysis |
+| **Tier 2 — Balanced / Mid** | Strong quality at a fraction of flagship cost | GPT mid-tier, Claude Sonnet / balanced equivalents | Customer support chat, RAG synthesis, structured extraction, general summarization |
+| **Tier 3 — Small / Fast** | Ultra-low token cost & latency | GPT-4o mini / small open-weights equivalents | Classification, routing, formatting, tool-call arguments, nightly batch summaries |
 
 ---
 
