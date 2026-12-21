@@ -55,3 +55,4 @@
 - **Headline:** Know your real LLM cost ceiling before you refactor.
 - **Action:** Run a 60-second estimate on `/` or inspect a sample `/r/[slug]` report.
 
+- **Live URL:** https://meterline-calculator.vercel.app

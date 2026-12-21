@@ -57,8 +57,8 @@ I did not trust AI outputs blindly for deterministic cost calculations, official
 
 ---
 
-## Next Milestone (Day 6)
+## Live Deployment (Day 6)
 
-- Deploy to Vercel with production environment variables.
-- Run final end-to-end smoke tests on `/`, `/api/intake`, `/api/reports`, and `/r/[slug]`.
-- Update `README.md` with the live production URL and submit.
+- Deployed to Vercel production: https://meterline-calculator.vercel.app
+- Updated `README.md` with the live production URL.
+- Next: Capture final screenshots, record demo video, and submit.
