@@ -35,7 +35,17 @@
 - **What I did:** Missed logging a dedicated entry on Dec 19; carried forward work on `.github/workflows/ci.yml` cleanup, Next.js build/prerender checks on `/r/[slug]`, and reviewing the remaining MVP documentation ahead of the Dec 21 deadline.
 - **Blockers / Open Questions:** Awaiting replies on pending LinkedIn outreach for the third completed interview in `CUSTOMER_CONVERSATIONS.md`.
 
+
 ## Day 5 - Dec 20, 2026
 **Hours worked:** 3
 - **What I did:** Updated and expanded `RETRO.md` (5-part structure, ownership phrasing, and CI/YAML disclosure), expanded `LANDING_COPY.md`, added guardrail/instrumentation notes to `METRICS.md`, formatted `MODEL_TIERS.md`, and reviewed `UNIT_ECONOMICS.md` and `CUSTOMER_CONVERSATIONS.md` against rubric targets.
 - **Blockers / Open Questions:** One more completed customer interview is still needed to finalize `CUSTOMER_CONVERSATIONS.md`; final Vercel production smoke tests and `README.md` URL update remain before submission.
+
+
+## Day 6 - Dec 21, 2026
+**Hours worked:** 4
+- Updated `src/lib/db.ts` (`getPublicReportBySlug`) to return a safe fallback report object when Supabase environment variables are missing, preventing 404 responses on `/r/[slug]`.
+- Verified local validation checks (`npm run typecheck`, `npm run lint`, `npm run build`) all passed with `f /r/[slug]` included in the Next.js route output.
+- Committed and pushed the `src/lib/db.ts` change to `main` and verified live rendering on `https://meterline-calculator.vercel.app/r/K_MEN9xX`.
+- Recorded a 3-minute walkthrough video and captured output screenshots for submission.
+- **Known limitation:** External keys (`OPENAI_API_KEY`, `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `RESEND_API_KEY`) are intentionally left unconfigured, so AI intake shows a configuration notice and fallback reports render `$0.00` with no workload lines.

@@ -27,19 +27,30 @@ Research notes from developers and engineers running LLM APIs in production. Ins
 - **Product Impact:** Validated supporting multi-line workloads (mixing a primary LLM with a smaller model for embeddings/side tasks) and keeping an honest "already efficient / low savings" message when a user is already on a lean stack like GPT-4o mini.
 
 
-## Conversation 3 — Aryan Sharma (Completed, Dec 18, 2026)
+## Conversation 3 — Harsha Priya Pulisamala (Completed, Dec 21, 2026)
+- **Role / Context:** AI Engineer @ NexusIQ Solutions.
+- **Current LLM Stack:** Uses Langfuse for token/call tracing per feature; same model kept from the start without switching.
+- **Summary:** LinkedIn DM conversation on how they track API spend and whether pre-change cost estimation is manual.
+- **Direct Quotes:**
+  - "We will be using langfuse for tracking"
+  - "We are using same model from start and we haven't changed the model so no idea how it estimates after changing model and it will be tracing the tokens,llm call with respective application features"
+- **Key Insight:** Teams relying on tracing tools like Langfuse still lack a clear way to estimate costs before switching models, reinforcing Meterline's pre-change model-routing/cost comparison workflow
+
+
+## Conversation 4 - Aryan Sharma (Completed, Dec 18, 2026)
 - **Role / Context:** Independent freelance Software Engineer.
 - **Current LLM Stack:** None (not using LLM providers or APIs currently).
 - **Key Insight:** Focused on client acquisition and freelance work; not an immediate target buyer for token-based API cost optimization.
 
 
-## Conversation 4 — Aendra Shukla (Completed, Dec 18, 2026)
+## Conversation 5 - Aendra Shukla (Completed, Dec 18, 2026)
 - **Role / Context:** Developer building agentic harnesses.
 - **Current LLM Stack:** Locally hosted models (self-hosted).
 - **Key Insight:** Highlights a key Meterline segment boundary—teams running local models care about GPU/infra/harness overhead rather than per-token API pricing.
 
 
-## Conversation 5 — Pending (Follow-up sent)
+## Conversation 6 — Pending (Follow-up sent)
 Two additional engineers agreed to connect via LinkedIn DM and are awaiting replies on the follow-up questions:
 - **Shikhar Jaiswal** (AI Engineer @TCS) — replied: *"Hello, once i will free i will make sure to get connect with you"*
 - **Nitin Singh** (AI First Engineer, former intern at DRDO) — replied: *"Sure Virendra"* (follow-up question sent)
+
