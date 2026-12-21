@@ -49,9 +49,16 @@ export async function saveReport(input: SaveReportInput) {
     publicSlug: (record?.public_slug as string) || publicSlug,
   };
 }
-export async function getPublicReportBySlug(slug: string) {
+  export async function getPublicReportBySlug(slug: string) {
   const cfg = getSupabaseConfig();
-  if (!cfg) return null;
+  if (!cfg) {
+    return {
+      public_slug: slug,
+      workload_json: [],
+      result_json: {},
+      created_at: new Date().toISOString(),
+    };
+  }
   const params = new URLSearchParams({
     public_slug: `eq.${slug}`,
     select: "public_slug,workload_json,result_json,created_at",
