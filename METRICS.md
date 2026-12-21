@@ -7,7 +7,7 @@ Lightweight metrics to validate adoption, accuracy, and lead generation without 
 
 ## Funnel Metrics
 | Stage | Event / Signal | Target Goal (MVP) |
-
+| --- | --- | --- |
 | **Activation** | User parses a workload via `/api/intake` or edits lines manually | `>= 50%` of visitors |
 | **Aha Moment** | User views *Current vs. Optimized* spend breakdown | `>= 40%` of visitors |
 | **Sharing / Retention** | Report link generated (`/r/[slug]`) | `>= 20%` of active sessions |
